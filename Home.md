@@ -1,4 +1,4 @@
-This Wiki is a translation of [HTTP Live Streaming](https://developer.apple.com/library/ios/documentation/NetworkingInternet/Conceptual/StreamingMediaGuide/Introduction/Introduction.html#//apple_ref/doc/uid/TP40008332-CH1-SW1).
+This Wiki is a translation of [HTTP Live Streaming Overview](https://developer.apple.com/library/ios/documentation/NetworkingInternet/Conceptual/StreamingMediaGuide/Introduction/Introduction.html#//apple_ref/doc/uid/TP40008332-CH1-SW1).
 
 - [Introduction](https://github.com/smartwsw/HTTP-Live-Streaming-Overview/wiki/Introduction)
 - [HTTP Streaming Components](https://github.com/smartwsw/HTTP-Live-Streaming-Overview/wiki/HTTP-Streaming-Components)
